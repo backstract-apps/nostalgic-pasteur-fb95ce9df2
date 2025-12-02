@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nostalgic-pasteur-fb95ce9df2-srv
+spec:
+  selector:
+    app: nostalgic-pasteur-fb95ce9df2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
